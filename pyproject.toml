@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "percolate"
+version = "0.1.0"
+description = "Percolation Theory for Personal Financial Resilience — model your finances as a porous medium and discover your true financial safety net."
+requires-python = ">=3.10"
+dependencies = [
+    "textual>=0.50",
+    "rich>=13.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+]
+
+[project.scripts]
+percolate = "percolate.app:main"
